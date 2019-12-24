@@ -1,5 +1,5 @@
 ## [GetStarted](https://github.com/Atmosplay/MopubAdapter-AtmosplayAds-Android/wiki/Home#Get-Started)
-- [Integrate Atmosplay Ads SDK and AdMob SDK](https://github.com/Atmosplay/MopubAdapter-AtmosplayAds-Android/wiki/Home#Integrate-Atmosplay-Ads-SDK-and-AdMob-SDK)
+- [Integrate Atmosplay Ads SDK and Mopub SDK](https://github.com/Atmosplay/MopubAdapter-AtmosplayAds-Android/wiki/Home#Integrate-Atmosplay-Ads-SDK-and-Mopub-SDK)
 
 ## [Mopub Configuration Guide](https://github.com/Atmosplay/MopubAdapter-AtmosplayAds-Android/wiki/Home#Mopub-Configuration-Guide)
 - [Create New Mopub Ad Unit](https://github.com/Atmosplay/MopubAdapter-AtmosplayAds-Android/wiki/Home#Create-New-Mopub-Ad-Unit)
