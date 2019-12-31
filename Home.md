@@ -8,9 +8,9 @@ The following instructions apply to publishers looking to mediate their Mopub in
 ##  Integrate Atmosplay Ads SDK and Mopub SDK
 Using Android Studio as an example, here are some major steps. Please refer to [Mopub SDK Integration Guide](https://developers.mopub.com/publishers/get-started/) when integrate Mopub.
 
-## Add Atmosplay Ads SDK Dependence
+## Add Atmosplay Ads SDK Dependence and permission
 
-Add dependence in the build.gradle file of app module:
+### Add dependence in the build.gradle file of app module:
 
 ```java
 dependencies {
@@ -18,6 +18,12 @@ dependencies {
     // Atmosplay Ads dependency
     implementation 'com.atmosplayads:atmosplayads:3.0.0'
 }
+```
+
+### Add permission into AndroidManifest
+```xml
+<!-- Required for China-Mainland Traffic app , GooglePlay can be unloaded -->
+<uses-permission android:name="android.permission.READ_PHONE_STATE" />
 ```
 
 ## Add Mopub Ads SDK Dependence
